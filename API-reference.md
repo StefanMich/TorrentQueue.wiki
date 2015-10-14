@@ -6,7 +6,7 @@ liste over torrents i kø
 
 POST: {"link":"_torrentlink_"}
 
-tilføj torrent til kø
+tilføj torrent _torrentlink_ til kø
 
 PUT: 
 
