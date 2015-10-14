@@ -1,6 +1,4 @@
-API:
-
-/api/torrents
+URL: /api/torrents
 
 GET:
 
